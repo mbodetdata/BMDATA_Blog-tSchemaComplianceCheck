@@ -1,0 +1,41 @@
+id;nom;prenom;date_de_naissance;email;telephone;actif;sexe;salaire;nb_enfants;date_inscription;statut_client;newsletter;score_risque;id_national;source
+1;Dupont;Marie;1989-04-12;marie.dupont@example.com;+33 6 12 34 56 78;true;F;32000.50;2;2024-01-15;VIP;true;0.12;FR19890412A123;CSV
+2; MARTIN ;jean;12/04/1989;jean.martin@example.com;06 98 76 54 32;TRUE;m;31 500,00;0;15/01/2024;vip;1;0,8;FR-1989-0412-0001;CRM
+3;Nguyễn;Anh;04-12-1989;anh.nguyen@example.com;+84 912345678;1;F;€28000;1;2024/01/16;Standard;yes;1.05;VN19891204X9;API
+4;O'Connor;Sean;1989/04/12;sean.oconnor@example.com;(0)6-11-22-33-44;yes;M;not available;3;16-01-2024;STANDARD;no;0.3;UK19890412!!!!;CSV
+5;Durand;Claire;12.04.1989;claire.durand@example;0611223344;false;F;29000,7;two;2024-02-30;Gold;FALSE;0.45;FR19890412B;CRM
+6;Moreau;Lucas;Apr 12 1989;l.moreau@example.com;+33(0)611223344;0;H;27000;0;2024-01-17T10:15:00Z;STANDARD;0;0.02;FR19890412C456;API
+7;Lefèvre;Sophie;12 Apr 1989;sophie.lefevre@example.com;06.11.22.33.44;True;F;27.000,00;1;17/01/24;Standard;Oui;0,09;FR1989-0412-D;CSV
+8;Garcia;Carlos;1989-4-12;carlos.garcia@example.com;0033 6 11 22 33 44;False;M;25000.00; ;2024.01.18;standard;Non;0.5;ES19890412E789;CRM
+9;Schmidt;Anna;1989-04-12T00:00:00Z;anna.schmidt@example.com;+49 151 23456789;true;F;41000;1;2024-01-19 08:00:00;VIP;true;0.01;DE19890412F;API
+10;Lopez;Inés;1989-04-12 00:00:00;ines.lopez@example.com;+34 612 345 678;true;F;35000,00;2;2024/19/01;Vip;TRUE;0.15;ES19890412G;CSV
+11;Bernard;Paul;31/02/1990;paul.bernard@example.com;06 00 00 00 00;true;M;38000;1;2024-01-20;STANDARD;false;0.2;FR19900231H;CRM
+12;Petit;Emma;1990-13-01;emma.petit@example.com;06 12 34 56 7a;true;F;36000;0;2024-01-21;Standard;true;NaN;FR19901301I;API
+13;Roux;Noah;0000-00-00;noah.roux@example.com;;false;M;0;0;2024-01-22;Standard;false;-0.1;FR00000000J;CSV
+14;Fournier;Chloé;;chloe.fournier@example.com;+33 6 99 88 77 66;true;F;39000;1;2024-01-23;VIP;true;0.07;FR????K;CRM
+15;Gauthier;Tom;1992/7/3;tom.gauthier@example.com;06 11 22 33 44;true;M;45000;2;2024-01-24;Gold;yes;0.6;FR19920703L;API
+16;Chevalier;Léa;03-07-1992;lea.chevalier@example.com;06 11 22 33 44;TRUE;F;45 000,00;2;24/01/2024;GOLD;oui;0,65;FR19920703M0000000000000000000;CSV
+17;Faure;Hugo;07/03/1992;hugo.faure@example.com;06 11 22 33 44;false;M;42000;999;2024-01-25;Standard;non;0.4;FR19920307N;CRM
+18;Andre;Zoé;"3 juillet 1992";zoe.andre@example.com;06 11 22 33 44;true;F;37000€;1;25-01-2024;VIP;TRUE;0.11;FR19920703O;API
+19;Blanc;Adam;1992-07-03;adam.blanc@example.com;+33 6 11 22 33 44;true;M;37000.00;1;2024-01-26;Standard;true;0.11;FR19920703P;CSV
+20;Henry;Manon;1992.07.03;manon.henry@example.com;+33 6 11 22 33 44;yes;F;37,000.00;1;2024-01-27;Standard;1;0,11;FR19920703Q;CRM
+21;  Lemoine;Enzo;1992-07-03;enzolemoine@;06 11 22 33 44;true;M;33000;0;2024-01-28;Standard;true;0.2;FR19920703R;API
+22;Robert;Julia;07-03-1992;julia.robert@example.com;+33 6 11 22 33 44;0;F;41000;0;2024-01-29;VIP;0;0.05;FR19920307S;CSV
+23;Richard;Nina;1992/07/03;j.r@example.com;+33 6 11 22 33 44;false;F;41000;0;2024-01-30;Standard;false;0.05;FR19920703T;CRM
+24;Simon;Émile;1992-07-03T14:25:10+02:00;emile.simon@example.com;+33 6 11 22 33 44;true;M;41000;0;2024-01-31T23:59:59+01:00;Standard;true;0.05;FR19920703U;API
+25;Michel;Alex;1999-12-31;alex.michel@example.com;06 45 67 89 01;true;M;50000;0;2024-02-01;VIP;true;0.01;FR19991231V;CSV
+26;Lambert;Julie;14/06/1988;julie.lambert@example.com;0612345601;true;F;34000.00;1;05/02/2024;Standard;true;0.08;FR19880614A001;CSV
+27;Perrin;Thomas;22/11/1985;thomas.perrin@example.com;0612345602;true;M;42000.00;2;06/02/2024;VIP;false;0.12;FR19851122A002;CRM
+28;Renaud;Camille;03/03/1992;camille.renaud@example.com;0612345603;false;F;29500.00;0;06/02/2024;Standard;true;0.04;FR19920303A003;API
+29;Marchand;Louis;17/09/1980;louis.marchand@example.com;0612345604;true;M;51000.00;3;07/02/2024;Gold;false;0.15;FR19800917A004;CSV
+30;Caron;Élise;09/01/1995;elise.caron@example.com;0612345605;true;F;31000.00;0;07/02/2024;Standard;true;0.02;FR19950109A005;CRM
+31;Giraud;Antoine;28/04/1987;antoine.giraud@example.com;0612345606;true;M;38000.00;1;08/02/2024;Standard;true;0.06;FR19870428A006;API
+32;Boucher;Manon;11/12/1990;manon.boucher@example.com;0612345607;false;F;27000.00;0;08/02/2024;Standard;false;0.03;FR19901211A007;CSV
+33;Dupuis;Nicolas;05/05/1983;nicolas.dupuis@example.com;0612345608;true;M;46000.00;2;09/02/2024;VIP;true;0.09;FR19830505A008;CRM
+34;Fontaine;Sarah;19/08/1991;sarah.fontaine@example.com;0612345609;true;F;33000.00;1;09/02/2024;Standard;true;0.07;FR19910819A009;API
+35;Leroy;Maxime;02/02/1979;maxime.leroy@example.com;0612345610;true;M;52000.00;3;10/02/2024;Gold;false;0.18;FR19790202A010;CSV
+36;Robin;Clara;27/07/1994;clara.robin@example.com;0612345611;false;F;28500.00;0;10/02/2024;Standard;true;0.05;FR19940727A011;CRM
+37;Morel;Julien;13/10/1986;julien.morel@example.com;0612345612;true;M;39500.00;1;11/02/2024;Standard;true;0.06;FR19861013A012;API
+38;Simon;Laura;21/01/1993;laura.simon@example.com;0612345613;true;F;31500.00;0;11/02/2024;Standard;true;0.04;FR19930121A013;CSV
+39;Laurent;Pierre;30/06/1981;pierre.laurent@example.com;0612345614;true;M;48000.00;2;12/02/2024;VIP;false;0.11;FR19810630A014;CRM
+40;Rousseau;Anaïs;08/09/1989;anais.rousseau@example.com;0612345615;true;F;36000.00;1;12/02/2024;Standard;true;0.07;FR19890908A015;API

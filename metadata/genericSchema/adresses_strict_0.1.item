@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010">
+  <TalendMetadata:GenericSchemaConnection xmi:id="_-jFcYOViEfC-zbbhwQslgw" name="adresses" label="adresses" dataPackage="_9Nm3MeViEfC-zbbhwQslgw"/>
+  <TalendMetadata:GenericPackage xmi:id="_9Nm3MeViEfC-zbbhwQslgw" name="repository.metadataGenericSchema" dataManager="_-jFcYOViEfC-zbbhwQslgw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_9Nm3MuViEfC-zbbhwQslgw" id="_nhSUsOViEfC-zbbhwQslgw" label="adresses_strict">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_9Nm3M-ViEfC-zbbhwQslgw" name="id" label="id" length="11" talendType="id_Integer" key="true"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_9Nm3NOViEfC-zbbhwQslgw" name="personne_id" label="personne_id" length="11" talendType="id_Integer"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_9Nm3NeViEfC-zbbhwQslgw" name="numero" label="numero" length="11" talendType="id_Integer"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Ef0gkOVjEfC-zbbhwQslgw" name="rue" label="rue" length="50" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_GJLrEOVjEfC-zbbhwQslgw" name="ville" label="ville" length="50" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_HHshwOVjEfC-zbbhwQslgw" name="code_postal" label="code_postal" length="5" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_IVIlQOVjEfC-zbbhwQslgw" name="pays" label="pays" length="30" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_I-iuoOVjEfC-zbbhwQslgw" name="latitude" label="latitude" length="-1" talendType="id_Double"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_MkT7cOVjEfC-zbbhwQslgw" name="longitude" label="longitude" length="-1" talendType="id_Double"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_OHqkkOVjEfC-zbbhwQslgw" name="actif" label="actif" length="-1" talendType="id_Boolean"/>
+    </ownedElement>
+  </TalendMetadata:GenericPackage>
+</xmi:XMI>

@@ -1,0 +1,30 @@
+id;personne_id;numero;rue;ville;code_postal;pays;latitude;longitude;actif
+1;1;12;Rue de la Paix;Paris;75002;FR;48.8698;2.3305;true
+2;1;5;Avenue Victor Hugo;Paris;75116;FR;48,8738;2,2950;TRUE
+3;2;10;Rue Nationale;Lyon;69003;France;45.7600;4.8357;1
+4;3;;Nguyen Trai;Hô Chi Minh-Ville;;VN;10.762622;106.660172;yes
+5;4;221B;Baker Street;London;NW1;UK;51.5237;-0.1585;true
+6;5;3;Rue du Port;Marseille;13002;FR;43.2965;5.3698;false
+7;1;7;Rue Invalide;Paris;75000;FR;abc;2.3522;true
+8;6;42;Allée des Tests;Nantes;44000;FR;47.2184;-1.5536;TRUE
+9;7;18;Chemin Perdu;Toulouse;31000;FR;47.0000;;false
+10;8;9;Rue du Soleil;Nice;06000;FR;43.7102;7.2620;0
+11;9;1;Invalidenstraße;Berlin;10115;DE;52.5300;13.3849;true
+12;10;55;Calle Mayor;Madrid;28013;ES;40.4168;-3.7038;true
+13;11;8;Rue Imaginaire;Paris;75001;FR;48.8566;2.3522;true
+14;99;99;Rue Fantôme;NullePart;00000;FR;0;0;true
+15;26;10;Rue des Lilas;Paris;75011;FR;48.8575;2.3801;true
+16;27;25;Avenue de la République;Lyon;69003;FR;45.7578;4.8352;true
+17;28;8;Rue Victor Hugo;Bordeaux;33000;FR;44.8378;-0.5792;true
+18;29;42;Rue Nationale;Lille;59000;FR;50.6292;3.0573;true
+19;30;5;Boulevard Michelet;Marseille;13008;FR;43.2505;5.4014;true
+20;31;18;Rue des Carmes;Toulouse;31000;FR;43.6047;1.4442;true
+21;32;7;Rue Kervégan;Nantes;44000;FR;47.2138;-1.5561;true
+22;33;12;Rue de la Monnaie;Strasbourg;67000;FR;48.5819;7.7507;true
+23;34;30;Rue Faidherbe;Roubaix;59100;FR;50.6927;3.1746;true
+24;35;6;Rue de Siam;Brest;29200;FR;48.3904;-4.4861;true
+25;36;22;Place Bellecour;Lyon;69002;FR;45.7579;4.8320;true
+26;37;15;Rue Jean Jaurès;Reims;51100;FR;49.2583;4.0317;true
+27;38;9;Rue de la Paix;Nice;06000;FR;43.7009;7.2683;true
+28;39;14;Rue Gambetta;Montpellier;34000;FR;43.6119;3.8772;true
+29;40;3;Rue du Vieux Port;La Rochelle;17000;FR;46.1581;-1.1516;true

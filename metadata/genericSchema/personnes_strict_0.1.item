@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010">
+  <TalendMetadata:GenericSchemaConnection xmi:id="_9Nm3MOViEfC-zbbhwQslgw" name="repository.metadataGenericSchema" dataPackage="_9Nm3MeViEfC-zbbhwQslgw"/>
+  <TalendMetadata:GenericPackage xmi:id="_9Nm3MeViEfC-zbbhwQslgw" name="repository.metadataGenericSchema" dataManager="_9Nm3MOViEfC-zbbhwQslgw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_9Nm3MuViEfC-zbbhwQslgw" id="_nhSUsOViEfC-zbbhwQslgw" label="personnes_strict">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_9Nm3M-ViEfC-zbbhwQslgw" name="id" label="id" length="11" talendType="id_Integer"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_9Nm3NOViEfC-zbbhwQslgw" name="nom" label="nom" length="30" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_9Nm3NeViEfC-zbbhwQslgw" name="prenom" label="prenom" length="30" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_9Nm3NuViEfC-zbbhwQslgw" name="date_de_naissance" label="date_de_naissance" length="-1" talendType="id_Date" pattern="&quot;dd/MM/yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_9Nm3N-ViEfC-zbbhwQslgw" name="email" label="email" length="30" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_9Nm3OOViEfC-zbbhwQslgw" name="telephone" label="telephone" length="10" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_9Nm3POViEfC-zbbhwQslgw" name="actif" label="actif" length="-1" talendType="id_Boolean"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_xF9TcOVjEfC-zbbhwQslgw" name="sexe" label="sexe" length="1" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_yjK4UOVjEfC-zbbhwQslgw" name="salaire" label="salaire" length="-1" talendType="id_Double"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_1Jbv8OVjEfC-zbbhwQslgw" name="nb_enfants" label="nb_enfants" length="1" talendType="id_Integer"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_3PzmkOVjEfC-zbbhwQslgw" name="date_inscription" label="date_inscription" length="-1" talendType="id_Date" pattern="&quot;dd/MM/yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_617YsOVjEfC-zbbhwQslgw" name="statut_client" label="statut_client" length="10" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_8YxEcOVjEfC-zbbhwQslgw" name="newsletter" label="newsletter" length="-1" talendType="id_Boolean"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_9IgfUOVjEfC-zbbhwQslgw" name="score_risque" label="score_risque" length="-1" talendType="id_Double"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="__Vc4AOVjEfC-zbbhwQslgw" name="id_national" label="id_national" length="20" talendType="id_String"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_DZSg4OVkEfC-zbbhwQslgw" name="source" label="source" length="3" talendType="id_String"/>
+    </ownedElement>
+  </TalendMetadata:GenericPackage>
+</xmi:XMI>
